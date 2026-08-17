@@ -1,0 +1,16 @@
+FishSol Aura Detector
+Copyright 2026 FishSol Aura Detector contributors
+
+AuraDetector.ahk is an independently written AutoHotkey implementation of
+Roblox client-log monitoring. It does not contain FishSol source code, FishSol
+assets, Noteab/Coteab source code, or the Noteab/Coteab aura catalog.
+
+FishSol is a separate project by its respective contributors and is not
+included. Compatibility references are descriptive only and do not imply
+affiliation or endorsement.
+
+The log-based aura-detection approach was investigated with reference to the
+Noteab and Coteab projects. Those projects and their licenses remain the work
+of their respective contributors; no source or data from them is distributed
+in this repository.
+
