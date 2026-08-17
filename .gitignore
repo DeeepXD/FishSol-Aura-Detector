@@ -11,6 +11,8 @@ captures/
 *.jpeg
 *.webp
 *.mp4
+!assets/
+!assets/*.png
 .vscode/
 .idea/
 Thumbs.db
